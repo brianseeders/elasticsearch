@@ -1,1 +1,1 @@
-changed on the patch branch
+resolved by --resolve-cmd
